@@ -14,6 +14,16 @@
 
     <!-- JavaScript -->
     
+    <script>
+        window.widget = {
+        preferenceForKey: (k) => localStorage.getItem(k),
+        setPreferenceForKey: (v, k) => localStorage.setItem(k, v ?? ''),
+        openURL: (url) => window.open(url, '_blank'),
+        system: () => ({ outputString: '' }),
+        onshow: null, onhide: null, onremove: null,
+    };
+   </script>
+
     <script type='text/javascript' src='Script/MiscUtils.js' charset='utf-8'></script>
     <script type='text/javascript' src='Script/ArrayUtils.js' charset='utf-8'></script>
     <script type='text/javascript' src='Script/DateUtils.js' charset='utf-8'></script>
